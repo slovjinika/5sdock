@@ -3,16 +3,19 @@ name: Build and Release Dock
 on:
   push:
     tags:
-      - 'v*' # Спрацює, коли ви створите тег версії, наприклад v1.0.0
+      - 'v*'
+
+permissions:
+  contents: write
 
 jobs:
   build-linux:
     runs-on: ubuntu-latest
     steps:
-      - name: Завантажити вихідний код
+      - name: Завантажити код
         uses: actions/checkout@v4
 
-      - name: Встановити залежності GTK 3
+      - name: Встановити GTK 3
         run: |
           sudo apt-get update
           sudo apt-get install -y libgtk-3-dev pkg-config
@@ -20,7 +23,7 @@ jobs:
       - name: Скомпілювати dock
         run: gcc -O2 -Wall -Wextra -std=c11 dock.c -o dock $(pkg-config --cflags --libs gtk+-3.0) -lm
 
-      - name: Запакувати програму в архів
+      - name: Запакувати архів
         run: tar -czvf dock-linux-x64.tar.gz dock dock_config.json
 
       - name: Опублікувати в GitHub Releases
