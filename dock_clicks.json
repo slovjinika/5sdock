@@ -1,0 +1,65 @@
+{
+"File Manager": {
+    "clicks": 157,
+    "last_used": 1795816916,000000,
+    "last_used_at": "2026-11-28 00:01:56",
+    "abc_group": "A",
+    "is_stale": false
+  },
+"Firefox": {
+    "clicks": 60,
+    "last_used": null,
+    "last_used_at": "never",
+    "abc_group": "A",
+    "is_stale": false
+  },
+"LibreOffice": {
+    "clicks": 50,
+    "last_used": null,
+    "last_used_at": "never",
+    "abc_group": "A",
+    "is_stale": false
+  },
+"Word": {
+    "clicks": 32,
+    "last_used": null,
+    "last_used_at": "never",
+    "abc_group": "A",
+    "is_stale": false
+  },
+"Draw": {
+    "clicks": 29,
+    "last_used": null,
+    "last_used_at": "never",
+    "abc_group": "C",
+    "is_stale": false
+  },
+"Inkscape": {
+    "clicks": 7,
+    "last_used": null,
+    "last_used_at": "never",
+    "abc_group": "C",
+    "is_stale": false
+  },
+"Sublime": {
+    "clicks": 3,
+    "last_used": 1795815611,059417,
+    "last_used_at": "2026-11-27 23:40:11",
+    "abc_group": "C",
+    "is_stale": false
+  },
+"GIMP": {
+    "clicks": 2,
+    "last_used": null,
+    "last_used_at": "never",
+    "abc_group": "C",
+    "is_stale": false
+  },
+"Terminal": {
+    "clicks": 1,
+    "last_used": 1735815289,433896,
+    "last_used_at": "2025-01-02 12:54:49",
+    "abc_group": "C",
+    "is_stale": true
+  }
+}

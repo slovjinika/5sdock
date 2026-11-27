@@ -1,0 +1,79 @@
+{
+  "panel": {
+    "full_height": 50,
+    "hidden_height": 4,
+    "icon_size": 32,
+    "hide_delay_ms": 4000
+  },
+  "analytics": {
+    "stale_days": 30,
+    "abc_a_cutoff": 0.8,
+    "abc_b_cutoff": 0.95
+  },
+  "colors": {
+    "hidden_strip": "#dddddd",
+    "stale_bg": "rgba(229, 57, 53, 0.42)",
+    "stale_border": "rgba(229, 57, 53, 0.85)",
+    "stale_hover_bg": "rgba(229, 57, 53, 0.58)",
+    "stale_hover_border": "rgba(229, 57, 53, 1.0)",
+    "group_a_bg": "rgba(46, 125, 50, 0.36)",
+    "group_a_border": "rgba(46, 125, 50, 0.80)",
+    "group_a_hover_bg": "rgba(46, 125, 50, 0.52)",
+    "group_a_hover_border": "rgba(46, 125, 50, 1.0)",
+    "group_b_bg": "rgba(107, 114, 128, 0.22)",
+    "group_b_border": "rgba(107, 114, 128, 0.45)",
+    "group_b_hover_bg": "rgba(107, 114, 128, 0.36)",
+    "group_b_hover_border": "rgba(107, 114, 128, 0.70)",
+    "group_c_bg": "rgba(184, 190, 198, 0.16)",
+    "group_c_border": "rgba(184, 190, 198, 0.35)",
+    "group_c_hover_bg": "rgba(184, 190, 198, 0.30)",
+    "group_c_hover_border": "rgba(184, 190, 198, 0.60)"
+  },
+  "apps": [
+    {
+      "name": "Firefox",
+      "cmd": "firefox",
+      "icon_names": ["firefox", "browser"]
+    },
+    {
+      "name": "GIMP",
+      "cmd": "gimp",
+      "icon_names": ["gimp"]
+    },
+    {
+      "name": "Word",
+      "cmd": "libreoffice --writer",
+      "icon_names": ["libreoffice-writer"]
+    },
+    {
+      "name": "Inkscape",
+      "cmd": "inkscape",
+      "icon_names": ["inkscape", "org.inkscape.Inkscape"]
+    },
+    {
+      "name": "Sublime",
+      "cmd": "subl",
+      "icon_names": ["sublime-text", "subl"]
+    },
+    {
+      "name": "Terminal",
+      "cmd": "gnome-terminal",
+      "icon_names": ["utilities-terminal", "terminal"]
+    },
+    {
+      "name": "File Manager",
+      "cmd": "thunar ~/",
+      "icon_names": ["system-file-manager", "thunar", "org.xfce.thunar"]
+    },
+    {
+      "name": "LibreOffice",
+      "cmd": "libreoffice",
+      "icon_names": ["libreoffice-startcenter"]
+    },
+    {
+      "name": "Draw",
+      "cmd": "libreoffice --draw",
+      "icon_names": ["libreoffice-draw"]
+    }
+  ]
+}
