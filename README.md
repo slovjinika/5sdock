@@ -1,3 +1,5 @@
+![5S dock](image.png)
+
 # 5S Dock (`dock.py` & `dock.c`)
 
 An auto-hiding desktop dock panel built with **GTK+ 3** that sorts applications by launch frequency, highlights high-usage apps using **ABC analysis** (Group **A** in green), flags inactive apps after a configurable threshold (default **30 days** in red), and stores all settings in an external JSON file. Both **Python 3** (`dock.py`) and **C11** (`dock.c`) implementations are provided with identical behavior and file formats.
