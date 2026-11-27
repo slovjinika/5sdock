@@ -24,9 +24,9 @@ jobs:
         run: gcc -O2 -Wall -Wextra -std=c11 dock.c -o dock $(pkg-config --cflags --libs gtk+-3.0) -lm
 
       - name: Запакувати архів
-        run: tar -czvf dock-linux-x64.tar.gz dock dock_config.json
+        run: tar -czvf 5sdock-linux-x64.tar.gz dock dock_config.json
 
       - name: Опублікувати в GitHub Releases
         uses: softprops/action-gh-release@v2
         with:
-          files: dock-linux-x64.tar.gz
+          files: 5sdock-linux-x64.tar.gz
