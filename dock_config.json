@@ -16,7 +16,7 @@
     "stale_border": "rgba(229, 57, 53, 0.85)",
     "stale_hover_bg": "rgba(229, 57, 53, 0.58)",
     "stale_hover_border": "rgba(229, 57, 53, 1.0)",
-    "group_a_bg": "rgba(46, 125, 50, 0.36)",
+    "group_a_bg": "rgba(46, 125, 50, 0.10)",
     "group_a_border": "rgba(46, 125, 50, 0.80)",
     "group_a_hover_bg": "rgba(46, 125, 50, 0.52)",
     "group_a_hover_border": "rgba(46, 125, 50, 1.0)",
