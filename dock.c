@@ -522,7 +522,7 @@ static void load_default_config(DockConfig *cfg) {
     set_str_field(&cfg->stale_hover_bg, "rgba(229, 57, 53, 0.58)");
     set_str_field(&cfg->stale_hover_border, "rgba(229, 57, 53, 1.0)");
     set_str_field(&cfg->group_a_bg, "rgba(46, 125, 50, 0.10)");
-    set_str_field(&cfg->group_a_border, "rgba(46, 125, 50, 0.80)");
+    set_str_field(&cfg->group_a_border, "rgba(46, 125, 50, 0.50)");
     set_str_field(&cfg->group_a_hover_bg, "rgba(46, 125, 50, 0.52)");
     set_str_field(&cfg->group_a_hover_border, "rgba(46, 125, 50, 1.0)");
     set_str_field(&cfg->group_b_bg, "rgba(107, 114, 128, 0.22)");
