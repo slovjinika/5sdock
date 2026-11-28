@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Запакувати вихідний код
-        run: tar -czvf 5sdock-src.tar.gz dock.c dock.py dock_config.json dock_clicks.json dock_clicks.json.bak
+        run: tar -czvf 5sdock-src.tar.gz dock.c dock.py dock_config.json dock_clicks.json dock_clicks.json.bak README.md LICENSE
 
       - name: Опублікувати в GitHub Releases
         uses: softprops/action-gh-release@v2
