@@ -521,8 +521,8 @@ static void load_default_config(DockConfig *cfg) {
     set_str_field(&cfg->stale_border, "rgba(229, 57, 53, 0.85)");
     set_str_field(&cfg->stale_hover_bg, "rgba(229, 57, 53, 0.58)");
     set_str_field(&cfg->stale_hover_border, "rgba(229, 57, 53, 1.0)");
-    set_str_field(&cfg->group_a_bg, "rgba(46, 125, 50, 0.10)");
-    set_str_field(&cfg->group_a_border, "rgba(46, 125, 50, 0.50)");
+    set_str_field(&cfg->group_a_bg, "rgba(46, 125, 50, 0.36)");
+    set_str_field(&cfg->group_a_border, "rgba(46, 125, 50, 0.80)");
     set_str_field(&cfg->group_a_hover_bg, "rgba(46, 125, 50, 0.52)");
     set_str_field(&cfg->group_a_hover_border, "rgba(46, 125, 50, 1.0)");
     set_str_field(&cfg->group_b_bg, "rgba(107, 114, 128, 0.22)");
@@ -582,16 +582,21 @@ static char *build_config_json(const DockConfig *cfg) {
         cfg->hide_delay_ms
     );
 
+    char cutoff_a[G_ASCII_DTOSTR_BUF_SIZE];
+    char cutoff_b[G_ASCII_DTOSTR_BUF_SIZE];
+    g_ascii_formatd(cutoff_a, sizeof(cutoff_a), "%.4g", cfg->abc_a_cutoff);
+    g_ascii_formatd(cutoff_b, sizeof(cutoff_b), "%.4g", cfg->abc_b_cutoff);
+
     g_string_append_printf(
         sb,
         "  \"analytics\": {\n"
         "    \"stale_days\": %d,\n"
-        "    \"abc_a_cutoff\": %.4g,\n"
-        "    \"abc_b_cutoff\": %.4g\n"
+        "    \"abc_a_cutoff\": %s,\n"
+        "    \"abc_b_cutoff\": %s\n"
         "  },\n",
         cfg->stale_days,
-        cfg->abc_a_cutoff,
-        cfg->abc_b_cutoff
+        cutoff_a,
+        cutoff_b
     );
 
     g_string_append(sb, "  \"colors\": {\n");
@@ -857,7 +862,9 @@ static char *build_stats_json(const DockApp *app) {
         g_string_append(sb, ": {\n");
         g_string_append_printf(sb, "    \"clicks\": %d,\n", a->clicks);
         if (a->has_last_used) {
-            g_string_append_printf(sb, "    \"last_used\": %.6f,\n", a->last_used);
+            char num_buf[G_ASCII_DTOSTR_BUF_SIZE];
+            g_ascii_formatd(num_buf, sizeof(num_buf), "%.6f", a->last_used);
+            g_string_append_printf(sb, "    \"last_used\": %s,\n", num_buf);
         } else {
             g_string_append(sb, "    \"last_used\": null,\n");
         }
